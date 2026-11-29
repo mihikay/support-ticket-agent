@@ -1,7 +1,7 @@
 # Support Ticket Agent
 
 A great support bot knows when a customer needs a real person, and makes sure they get one.
-This agent reads incoming customer tickets, drafts replies to the routine ones, and gently passes
+This agent reads incoming customer tickets, drafts replies to the routine ones, and passes
 anything risky, confusing or emotional to a person, with a note explaining why. It runs on a laptop with free local models,
 so there's no API bill.
 
