@@ -1,0 +1,113 @@
+{
+  "val": {
+    "n": 4018,
+    "intent_accuracy": 0.9978,
+    "intent_macro_f1": 0.9978,
+    "category_accuracy": 1.0,
+    "share_below_0.5_confidence": 0.0012,
+    "accuracy_when_confidence_ge_0.5": 0.9983,
+    "top_confusions": [
+      [
+        "track_order -> change_order",
+        4
+      ],
+      [
+        "registration_problems -> create_account",
+        2
+      ],
+      [
+        "change_order -> place_order",
+        1
+      ],
+      [
+        "create_account -> registration_problems",
+        1
+      ],
+      [
+        "get_refund -> track_refund",
+        1
+      ]
+    ]
+  },
+  "test": {
+    "n": 4136,
+    "intent_accuracy": 0.9988,
+    "intent_macro_f1": 0.9988,
+    "category_accuracy": 0.9995,
+    "share_below_0.5_confidence": 0.0007,
+    "accuracy_when_confidence_ge_0.5": 0.999,
+    "top_confusions": [
+      [
+        "cancel_order -> delete_account",
+        1
+      ],
+      [
+        "change_order -> delete_account",
+        1
+      ],
+      [
+        "change_order -> place_order",
+        1
+      ],
+      [
+        "contact_customer_service -> contact_human_agent",
+        1
+      ],
+      [
+        "registration_problems -> create_account",
+        1
+      ]
+    ]
+  },
+  "test_per_intent_f1": {
+    "cancel_order": 0.998,
+    "change_order": 0.993,
+    "change_shipping_address": 1.0,
+    "check_cancellation_fee": 1.0,
+    "check_invoice": 1.0,
+    "check_payment_methods": 1.0,
+    "check_refund_policy": 1.0,
+    "complaint": 1.0,
+    "contact_customer_service": 0.997,
+    "contact_human_agent": 0.997,
+    "create_account": 0.997,
+    "delete_account": 0.994,
+    "delivery_options": 1.0,
+    "delivery_period": 1.0,
+    "edit_account": 1.0,
+    "get_invoice": 1.0,
+    "get_refund": 1.0,
+    "newsletter_subscription": 1.0,
+    "payment_issue": 1.0,
+    "place_order": 0.997,
+    "recover_password": 1.0,
+    "registration_problems": 0.997,
+    "review": 1.0,
+    "set_up_shipping_address": 1.0,
+    "switch_account": 1.0,
+    "track_order": 1.0,
+    "track_refund": 1.0
+  },
+  "test_by_closeness_to_train": {
+    "0.0-0.6": {
+      "n": 46,
+      "accuracy": 0.9783
+    },
+    "0.6-0.7": {
+      "n": 177,
+      "accuracy": 0.9944
+    },
+    "0.7-0.8": {
+      "n": 559,
+      "accuracy": 0.9982
+    },
+    "0.8-0.9": {
+      "n": 1413,
+      "accuracy": 0.9993
+    },
+    "0.9-1.0": {
+      "n": 1941,
+      "accuracy": 0.9995
+    }
+  }
+}

@@ -1,0 +1,8 @@
+data/
+logs/
+artifacts/
+venv/
+.venv/
+.git/
+eval/
+tests/

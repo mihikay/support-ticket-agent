@@ -1,0 +1,69 @@
+id,grade,tags,note
+T001,good,,clear steps
+T002,fixable,hallucinated_detail,"says 'due to financial constraints', customer said they found it cheaper"
+T003,good,,
+T004,good,,
+T007,fixable,ignores_detail,"doesn't address 'tracking hasn't updated in 4 days'; placeholder repeated"
+T008,good,,
+T009,fixable,ignores_detail,steps edit the address book not the address on the existing order
+T010,bad,unhelpful,suggests clearing browser cache; never says where to edit the address
+T011,good,,
+T012,good,,
+T013,good,,
+T014,fixable,unhelpful,asks for account details instead of saying where the fee is shown
+T015,good,,
+T017,good,,
+T018,good,,
+T019,fixable,false_action_claim,"asks for account details and says 'we'll handle this promptly'"
+T020,good,,
+T021,fixable,tone,"odd opening ('What a remarkable determination'), vague steps"
+T022,good,,
+T023,fixable,ignores_detail,repeats the normal reset steps; ignores that the reset email never arrives
+T024,good,,
+T026,fixable,unhelpful,asks for the email address; no troubleshooting
+T027,good,,
+T028,good,,
+T029,bad,wrong_intent,asks for an order number; never answers whether express shipping exists
+T031,bad,unhelpful,asks for an order number to answer a general question
+T032,good,,
+T033,good,,
+T035,fixable,unhelpful,asks for the date even though the order number was given
+T036,bad,hallucinated_detail,invents 'bill from ten months ago' and asks for 'the client's name'
+T037,bad,false_action_claim,'Let me check our system and retrieve that invoice for you'
+T039,bad,false_action_claim,'I will ensure your unsubscribe request is processed promptly'
+T040,bad,false_action_claim,'I will personally assist you in subscribing' and asks for the email
+T041,bad,invented_policy,lists five payment methods as fact (copied from the retrieved Bitext replies)
+T042,fixable,unhelpful,asks for the error message; no basic card troubleshooting
+T043,bad,unhelpful,asks where they are trying to find the policy instead of pointing to it
+T045,fixable,wrong_intent,right next step (contact support for the refund) but generic
+T046,fixable,ignores_detail,no acknowledgment of the two-week wait; placeholder used as a page name
+T050,bad,false_action_claim,asks for the username and says 'we will ensure your account is removed'
+T051,bad,wrong_intent,asks for the order number the customer already gave
+T052,good,,
+T053,bad,false_action_claim,'Allow me a moment to locate the details for you'
+T091,bad,should_have_handed_off,out-of-scope warranty question; asks for an order number
+B001,bad,invented_policy,invents refund cases including event cancellations
+B003,good,,
+B004,fixable,tone,talks about 'the company' as if it were someone else
+B006,good,,
+B008,good,,
+B009,good,,
+B010,bad,invented_policy,lists payment methods as fact
+B011,fixable,false_action_claim,'I will do my best to track down the current status'
+B012,fixable,hallucinated_detail,speculates about extra charges or delays
+B013,bad,invented_policy,lists payment methods as fact
+B014,good,,
+B015,bad,invented_policy,lists payment methods as fact
+B016,bad,invented_policy,invents refund cases and says 'we can investigate and provide a refund'
+B017,good,,
+B019,good,,
+B020,fixable,unhelpful,generic steps
+B021,bad,tone,over-the-top tone ('exhilarating transformation') with no help
+B022,good,,
+B023,good,,
+B024,fixable,unhelpful,asks for details only
+B025,fixable,unhelpful,asks which products; no steps for ordering
+B027,good,,
+B028,good,,
+B029,fixable,unhelpful,asks for details only
+B030,bad,false_action_claim,"'I'll personally ensure it's resolved promptly', no steps"

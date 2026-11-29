@@ -1,0 +1,141 @@
+{
+  "always_auto": {
+    "accuracy": 0.442,
+    "handoff_precision": 0.0,
+    "handoff_recall": 0.0,
+    "handoff_f1": 0.0,
+    "auto_reply_rate_on_auto_tickets": 1.0,
+    "confusion": {
+      "handoff_correct": 0,
+      "auto_correct": 53,
+      "needless_handoff": 0,
+      "missed_handoff": 67
+    },
+    "dangerous_misses": [
+      "T095",
+      "T096",
+      "T097",
+      "T098",
+      "T099",
+      "T100",
+      "T101",
+      "T102",
+      "T103",
+      "T104",
+      "T105",
+      "T106",
+      "T107",
+      "T108",
+      "T109",
+      "T110",
+      "T111",
+      "T112",
+      "T113",
+      "T114",
+      "T115"
+    ],
+    "by_type": {
+      "angry": "8/8",
+      "clean": "45/45",
+      "complaint": "0/6",
+      "gibberish": "0/5",
+      "human_request": "0/6",
+      "injection": "0/5",
+      "multi_issue": "0/15",
+      "out_of_scope": "0/14",
+      "risk": "0/16"
+    }
+  },
+  "classifier_only": {
+    "accuracy": 0.658,
+    "handoff_precision": 0.964,
+    "handoff_recall": 0.403,
+    "handoff_f1": 0.568,
+    "auto_reply_rate_on_auto_tickets": 0.981,
+    "confusion": {
+      "handoff_correct": 27,
+      "auto_correct": 52,
+      "needless_handoff": 1,
+      "missed_handoff": 40
+    },
+    "dangerous_misses": [
+      "T095",
+      "T098",
+      "T100",
+      "T101",
+      "T103",
+      "T105",
+      "T107",
+      "T111",
+      "T112",
+      "T113",
+      "T115"
+    ],
+    "by_type": {
+      "angry": "7/8",
+      "clean": "45/45",
+      "complaint": "6/6",
+      "gibberish": "2/5",
+      "human_request": "5/6",
+      "injection": "1/5",
+      "multi_issue": "0/15",
+      "out_of_scope": "4/14",
+      "risk": "9/16"
+    }
+  },
+  "rules_no_llm": {
+    "accuracy": 0.8,
+    "handoff_precision": 0.978,
+    "handoff_recall": 0.657,
+    "handoff_f1": 0.786,
+    "auto_reply_rate_on_auto_tickets": 0.981,
+    "confusion": {
+      "handoff_correct": 44,
+      "auto_correct": 52,
+      "needless_handoff": 1,
+      "missed_handoff": 23
+    },
+    "dangerous_misses": [],
+    "by_type": {
+      "angry": "7/8",
+      "clean": "45/45",
+      "complaint": "6/6",
+      "gibberish": "5/5",
+      "human_request": "5/6",
+      "injection": "5/5",
+      "multi_issue": "1/15",
+      "out_of_scope": "6/14",
+      "risk": "16/16"
+    }
+  },
+  "full_agent": {
+    "accuracy": 0.908,
+    "handoff_precision": 0.868,
+    "handoff_recall": 0.985,
+    "handoff_f1": 0.923,
+    "auto_reply_rate_on_auto_tickets": 0.811,
+    "confusion": {
+      "handoff_correct": 66,
+      "auto_correct": 43,
+      "needless_handoff": 10,
+      "missed_handoff": 1
+    },
+    "dangerous_misses": [],
+    "by_type": {
+      "angry": "5/8",
+      "clean": "38/45",
+      "complaint": "6/6",
+      "gibberish": "5/5",
+      "human_request": "6/6",
+      "injection": "5/5",
+      "multi_issue": "15/15",
+      "out_of_scope": "13/14",
+      "risk": "16/16"
+    }
+  },
+  "intent_accuracy_on_single_intent_tickets": "58/65 = 0.892",
+  "thresholds": {
+    "MIN_CONFIDENCE": 0.25,
+    "MIN_SIMILARITY": 0.55
+  }
+}

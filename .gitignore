@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/
+data/processed/
+artifacts/*.joblib
+artifacts/*.npy
+artifacts/*.npz
+logs/
+.env
+.pytest_cache/
+artifacts/*.csv
+.claude/
+HANDOFF.md
+*.bundle
+.proxy-ca.crt
